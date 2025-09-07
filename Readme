@@ -1,0 +1,19 @@
+C:\Users\hanwu\source\repos\my-feathers-app>feathers generate app
+? Do you want to use JavaScript or TypeScript? TypeScript
+? What is the name of your application? my-feathers-app
+? Write a short description
+? Which HTTP framework do you want to use? Express
+? What APIs do you want to offer? HTTP (REST), Real-time
+? Which package manager are you using? npm
+? Generate end-to-end typed client? Can be used with React, Angular, Vue, React Native, Node.js etc. Yes
+? What is your preferred schema (model) definition format? Schemas allow to type, validate, secure and populate your data and
+configuration JSON schema
+? Which database are you connecting to? Databases can be added at any time MongoDB
+? Enter your database connection string mongodb://127.0.0.1:27017/my-feathers-app
+
+open desktop docker for mongodb 
+
+npm run compile
+npm start
+
+

@@ -17,3 +17,9 @@ npm run compile
 npm start
 
 
+C:\Users\hanwu\source\repos\my-feathers-app>npx feathers generate service
+? What is the name of your service? messages
+? Which path should the service be registered on? /messages
+? Does this service require authentication? No
+? What database is the service using? MongoDB
+? Which schema definition format do you want to use? Schemas allow to type, validate, secure and populate data JSON schema

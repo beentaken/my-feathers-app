@@ -15,6 +15,7 @@ open desktop docker for mongodb
 
 npm run compile
 npm start
+npm install kafkajs
 
 
 C:\Users\hanwu\source\repos\my-feathers-app>npx feathers generate service

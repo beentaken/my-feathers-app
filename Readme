@@ -1,3 +1,15 @@
+
+npm install kafkajs
+docker-compose -f mongodb-stack.yml up -d 
+
+docker system prune -a --volumes -f
+
+mkdir -p your-project-directory/scripts
+cd your-project-directory
+
+http://localhost:3030/messages
+http://localhost:3030
+
 C:\Users\hanwu\source\repos\my-feathers-app>feathers generate app
 ? Do you want to use JavaScript or TypeScript? TypeScript
 ? What is the name of your application? my-feathers-app
@@ -15,7 +27,7 @@ open desktop docker for mongodb
 
 npm run compile
 npm start
-npm install kafkajs
+
 
 
 C:\Users\hanwu\source\repos\my-feathers-app>npx feathers generate service

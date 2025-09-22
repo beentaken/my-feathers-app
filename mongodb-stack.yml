@@ -8,9 +8,9 @@ services:
     container_name: mongodb
     restart: unless-stopped
     environment:
-      MONGO_INITDB_ROOT_USERNAME: admin
-      MONGO_INITDB_ROOT_PASSWORD: password
-      MONGO_INITDB_DATABASE: my-feathers-app
+      MONGO_INITDB_ROOT_USERNAME: ${INIT_MONGO_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${INIT_MONGO_ROOT_PASSWORD}
+      MONGO_INITDB_DATABASE: ${INIT_INIT_MONGO_DATABASE}
     ports:
       - "27017:27017"
     volumes:

@@ -10,7 +10,7 @@ services:
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${INIT_MONGO_ROOT_USERNAME}
       MONGO_INITDB_ROOT_PASSWORD: ${INIT_MONGO_ROOT_PASSWORD}
-      MONGO_INITDB_DATABASE: ${INIT_INIT_MONGO_DATABASE}
+      MONGO_INITDB_DATABASE: ${INIT_MONGO_DATABASE}
     ports:
       - "27017:27017"
     volumes:
@@ -24,10 +24,10 @@ services:
     container_name: mongo-express
     restart: unless-stopped
     environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
-      ME_CONFIG_MONGODB_ADMINPASSWORD: password
+      ME_CONFIG_MONGODB_ADMINUSERNAME: ${ME_USERNAME}
+      ME_CONFIG_MONGODB_ADMINPASSWORD: ${ME_PASSWORD}
       ME_CONFIG_MONGODB_URL: mongodb://admin:password@mongodb:27017/
-      ME_CONFIG_BASICAUTH: false  # Disable auth for easier access
+      ME_CONFIG_BASICAUTH: ${ME_BASICAUTH}  # Disable auth for easier access
       ME_CONFIG_SITE_BASEURL: /  # Ensure root access works
     ports:
       - "8081:8081"

@@ -1,12 +1,14 @@
+Feathers v5
 
-npm install kafkajs
 docker-compose -f mongodb-stack.yml up -d 
+docker compose -f docker-compose.yml up -d
 
 docker system prune -a --volumes -f
 
 mkdir -p your-project-directory/scripts
 cd your-project-directory
 
+http://localhost:3030/messages2
 http://localhost:3030/messages
 http://localhost:3030
 

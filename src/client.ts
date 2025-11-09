@@ -7,9 +7,6 @@ import type { AuthenticationClientOptions } from '@feathersjs/authentication-cli
 import { crudClient } from './services/crud/crud.shared'
 export type { Crud, CrudData, CrudQuery, CrudPatch } from './services/crud/crud.shared'
 
-import { crulClient } from './services/curl/curl.shared'
-export type { Crul, CrulData, CrulQuery, CrulPatch } from './services/curl/curl.shared'
-
 import { messagesClient } from './services/messages/messages.shared'
 export type {
   Messages,
@@ -45,7 +42,6 @@ export const createClient = <Configuration = any,>(
   client.set('connection', connection)
 
   client.configure(messagesClient)
-  client.configure(crulClient)
   client.configure(crudClient)
   return client
 }

@@ -8,7 +8,7 @@ docker system prune -a --volumes -f
 mkdir -p your-project-directory/scripts
 cd your-project-directory
 
-http://localhost:3030/messages2
+http://localhost:3030/crud
 http://localhost:3030/messages
 http://localhost:3030
 
@@ -38,3 +38,9 @@ C:\Users\hanwu\source\repos\my-feathers-app>npx feathers generate service
 ? Does this service require authentication? No
 ? What database is the service using? MongoDB
 ? Which schema definition format do you want to use? Schemas allow to type, validate, secure and populate data JSON schema
+
+
+
+ docker-compose build
+ docker-compose up -d
+ docker-compose down
